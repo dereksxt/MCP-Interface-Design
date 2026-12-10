@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW - Prueba de conducción</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <a class="brand" href="home.html">
+        <span class="brand-name">BMW</span>
+        <span class="brand-tagline">THE ULTIMATE DRIVING MACHINE</span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="home.html">INICIO</a>
+        <a href="modelos.html">MODELOS</a>
+        <a href="detalles.html">BMW M4</a>
+        <a class="active" href="formulario.html">PRUEBA DE CONDUCCIÓN</a>
+      </nav>
+    </header>
+
+    <section class="form-panel">
+      <div class="panel-copy">
+        <p class="eyebrow">TU PRÓXIMA HISTORIA</p>
+        <h1>EMPIEZA AL<br>VOLANTE.</h1>
+        <p class="description">Reserva una prueba de conducción y descubre lo que significa conducir un BMW.</p>
+      </div>
+
+      <form class="form-card">
+        <h2>SOLICITA TU PRUEBA DE CONDUCCIÓN</h2>
+        <p class="form-intro">Déjanos tus datos y contactaremos contigo para concretar la cita.</p>
+
+        <div class="field-row">
+          <label>
+            <span>NOMBRE</span>
+            <input type="text" name="nombre" placeholder="Tu nombre">
+          </label>
+          <label>
+            <span>APELLIDOS</span>
+            <input type="text" name="apellidos" placeholder="Tus apellidos">
+          </label>
+        </div>
+
+        <label>
+          <span>CORREO ELECTRÓNICO</span>
+          <input type="email" name="email" placeholder="nombre@email.com">
+        </label>
+
+        <label class="phone-field">
+          <span>TELÉFONO</span>
+          <input type="tel" name="telefono" placeholder="+34 600 000 000">
+        </label>
+
+        <label>
+          <span>MODELO QUE TE INTERESA</span>
+          <select name="modelo">
+            <option value="">Selecciona un modelo BMW</option>
+            <option>BMW Serie 1</option>
+            <option>BMW Serie 3</option>
+            <option>BMW M4 Competition</option>
+          </select>
+        </label>
+
+        <label>
+          <span>CONCESIONARIO PREFERIDO</span>
+          <select name="concesionario">
+            <option value="">Selecciona una ubicación</option>
+            <option>Madrid</option>
+            <option>Barcelona</option>
+            <option>Valencia</option>
+          </select>
+        </label>
+
+        <label class="consent">
+          <input type="checkbox" name="consent">
+          <span>Acepto la política de privacidad y el contacto comercial.</span>
+        </label>
+
+        <button type="submit">SOLICITAR MI PRUEBA</button>
+      </form>
+    </section>
+
+    <footer class="footer">
+      <p>BMW EXPERIENCE</p>
+      <p>© 2026 BMW. Proyecto conceptual de diseño.</p>
+    </footer>
+  </main>
+</body>
+</html>
