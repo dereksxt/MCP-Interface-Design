@@ -1,0 +1,45 @@
+:root {
+  /* 1. Colores por rol (nunca nombres literales como --azul) */
+  --color-primary: #0066b1;
+  --color-primary-hover: #004f8a;
+  --color-bg-dark: #0f1318;
+  --color-bg-light: #ffffff;
+  --color-surface-card: #f4f5f7;
+  --color-text-main: #1a1a1a;
+  --color-text-muted: #5c626a;
+  --color-text-inverse: #ffffff;
+  --color-border: #d9dde2;
+  --color-error: #c8102e;
+
+  /* 2. Tipografía */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --text-sm: 0.875rem;   /* 14px */
+  --text-base: 1rem;     /* 16px */
+  --text-lg: 1.25rem;    /* 20px */
+  --text-xl: 1.5rem;     /* 24px */
+  --text-2xl: 2.25rem;   /* 36px */
+  --text-3xl: 3.25rem;   /* 52px */
+  --leading-tight: 1.15;
+  --leading-normal: 1.5;
+
+  /* 3. Escala de espaciado (base 8px / 0.5rem) */
+  --space-1: 0.25rem;    /* 4px */
+  --space-2: 0.5rem;     /* 8px */
+  --space-3: 1rem;       /* 16px */
+  --space-4: 1.5rem;     /* 24px */
+  --space-5: 2rem;       /* 32px */
+  --space-6: 3rem;       /* 48px */
+  --space-7: 4rem;       /* 64px */
+  --space-8: 6rem;       /* 96px */
+
+  /* 4. Radios de borde */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+
+  /* 5. Tematización de Bootstrap */
+  --bs-primary: var(--color-primary);
+  --bs-body-font-family: var(--font-sans);
+  --bs-body-color: var(--color-text-main);
+  --bs-body-bg: var(--color-bg-light);
+  --bs-border-radius: var(--radius-sm);
+}
