@@ -1,0 +1,307 @@
+/* ==========================================================================
+   1. RESET Y ESTILOS BASE (MOBILE-FIRST)
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-text-main);
+  background-color: var(--color-bg-light);
+  overflow-x: hidden; /* Evita scroll horizontal en 360px */
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ==========================================================================
+   2. CABECERA Y NAVEGACIÓN (FLEXBOX + COLLAPSE BOOTSTRAP)
+   ========================================================================== */
+.site-header {
+  background-color: var(--color-bg-light);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-nav {
+  padding-block: var(--space-3);
+}
+
+.nav-container {
+  width: 100%;
+  max-width: 75rem; /* 1200px */
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  min-width: 2.75rem; /* Área táctil >= 44px */
+  min-height: 2.75rem;
+}
+
+.navbar-toggler {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border-color: var(--color-border);
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: var(--space-3) 0 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem; /* Área táctil >= 44px en móvil */
+  padding-inline: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover {
+  color: var(--color-text-main);
+}
+
+.nav-link.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
+
+/* ==========================================================================
+   3. BOTONES REUTILIZABLES (FLEXBOX)
+   ========================================================================== */
+.btn-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 2.75rem; /* 44px mínimo táctil */
+  padding: var(--space-2) var(--space-4);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+}
+
+.btn-brand--primary {
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
+}
+
+.btn-brand--primary:hover {
+  background-color: var(--color-primary-hover);
+  color: var(--color-text-inverse);
+}
+
+.btn-brand--dark {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-inverse);
+}
+
+.btn-brand--dark:hover {
+  background-color: var(--color-primary);
+  color: var(--color-text-inverse);
+}
+
+/* ==========================================================================
+   4. SECCIÓN HERO (CSS GRID CON GRID-TEMPLATE-AREAS)
+   ========================================================================== */
+.hero-section {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-inverse);
+  padding-block: var(--space-6);
+}
+
+.hero-grid {
+  max-width: 75rem;
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+  display: grid;
+  gap: var(--space-5);
+  /* En móvil priorizamos que el usuario vea el coche y el titular arriba */
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "media"
+    "content";
+}
+
+.hero-content {
+  grid-area: content;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.hero-media {
+  grid-area: media;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.eyebrow-text {
+  margin: 0;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted);
+}
+
+.eyebrow-text--accent {
+  color: var(--color-primary);
+}
+
+.hero-title {
+  margin: 0;
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  line-height: var(--leading-tight);
+  text-transform: uppercase;
+}
+
+.hero-description {
+  margin: 0;
+  font-size: var(--text-base);
+  color: var(--color-border);
+  max-width: 38ch;
+}
+
+/* ==========================================================================
+   5. BANNER CTA SECUNDARIO Y FOOTER (FLEXBOX)
+   ========================================================================== */
+.cta-banner {
+  background-color: var(--color-bg-light);
+  padding-block: var(--space-6);
+}
+
+.cta-container {
+  max-width: 75rem;
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.cta-text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.section-title {
+  margin: 0;
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+}
+
+.section-subtitle {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.site-footer {
+  background-color: var(--color-bg-dark);
+  color: var(--color-text-inverse);
+  padding-block: var(--space-4);
+}
+
+.footer-container {
+  max-width: 75rem;
+  margin-inline: auto;
+  padding-inline: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.footer-brand {
+  margin: 0;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.footer-copy {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+/* ==========================================================================
+   6. BREAKPOINTS RESPONSIVE (MIN-WIDTH JUSTIFICADOS POR CONTENIDO)
+   ========================================================================== */
+/* 768px (48rem): La navbar cabe horizontalmente sin colapsar y el CTA se alinea */
+@media (min-width: 48rem) {
+  .navbar-collapse {
+    flex-grow: 0;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    padding-top: 0;
+    gap: var(--space-4);
+  }
+
+  .cta-container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* 992px (62rem): El Hero pasa a dos columnas asimétricas con texto a la izquierda */
+@media (min-width: 62rem) {
+  .hero-section {
+    padding-block: var(--space-8);
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr 1.2fr;
+    grid-template-areas: "content media";
+    align-items: center;
+  }
+
+  .hero-title {
+    font-size: var(--text-3xl);
+  }
+}
