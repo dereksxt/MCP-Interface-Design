@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prueba de conducción | BMW Experience</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- CABECERA Y NAVEGACIÓN -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand-md site-nav" aria-label="Navegación principal">
+      <div class="nav-container">
+        <a class="brand-logo" href="index.html" aria-label="BMW Inicio">
+          <img src="img/bmw.png" alt="Logotipo de BMW" width="44" height="44">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Inicio</a></li>
+            <li><a class="nav-link" href="modelos.html">Modelos</a></li>
+            <li><a class="nav-link" href="detalles.html">Detalles</a></li>
+            <li><a class="nav-link active" aria-current="page" href="formulario.html">Prueba de conducción</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main id="contenido-principal">
+    <section class="form-section" aria-labelledby="form-titulo">
+      <div class="form-layout">
+        <!-- Columna izquierda informativa -->
+        <div class="form-intro">
+          <p class="eyebrow-text eyebrow-text--accent">Tu próxima historia</p>
+          <h1 id="form-titulo" class="page-title">Empieza al volante.</h1>
+          <p class="section-subtitle">Reserva una prueba de conducción y descubre lo que significa conducir un BMW.</p>
+        </div>
+
+        <!-- Columna derecha: tarjeta con formulario Bootstrap -->
+        <div class="form-card">
+          <h2 class="form-card__title">Solicita tu prueba de conducción</h2>
+          <p class="form-card__subtitle">Déjanos tus datos y encontraremos el día perfecto para que sientas tu BMW.</p>
+
+          <form action="#" method="post" class="bmw-form" novalidate>
+            <div class="form-row-2">
+              <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                <div class="error-hint" id="error-nombre">Introduce tu nombre (obligatorio).</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="apellidos" class="form-label">Apellidos</label>
+                <input type="text" class="form-control" id="apellidos" name="apellidos" placeholder="Tus apellidos" required>
+                <div class="error-hint" id="error-apellidos">Introduce tus apellidos (obligatorio).</div>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="correo" class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@correo.com" required>
+              <div class="error-hint" id="error-correo">Introduce un correo electrónico válido (ej. usuario@dominio.com).</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="telefono" class="form-label">Teléfono</label>
+              <input type="tel" class="form-control" id="telefono" name="telefono" placeholder="+34 600 000 000" required>
+              <div class="error-hint" id="error-telefono">Introduce un teléfono de contacto válido.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="modelo" class="form-label">Modelo de interés</label>
+              <select class="form-select" id="modelo" name="modelo" required>
+                <option value="" selected disabled>Selecciona un modelo BMW</option>
+                <option value="serie-1">BMW Serie 1</option>
+                <option value="serie-3">BMW Serie 3</option>
+                <option value="m4-competition">BMW M4 Competition</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="concesionario" class="form-label">Concesionario preferido</label>
+              <select class="form-select" id="concesionario" name="concesionario" required>
+                <option value="" selected disabled>Selecciona una ubicación</option>
+                <option value="barcelona">Barcelona</option>
+                <option value="madrid">Madrid</option>
+                <option value="valencia">Valencia</option>
+              </select>
+            </div>
+
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" id="privacidad" name="privacidad" required>
+              <label class="form-check-label" for="privacidad">
+                Acepto la política de privacidad y el aviso de protección de datos.
+              </label>
+            </div>
+
+            <button type="submit" class="btn-brand btn-brand--primary w-100">Solicitar mi prueba</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p class="footer-brand">BMW Experience</p>
+      <p class="footer-copy">© 2026 Proyecto educativo de diseño de interfaces.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
