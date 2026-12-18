@@ -559,4 +559,99 @@ img {
     grid-template-columns: 1fr 1.4fr;
     align-items: center;
   }
+  
+  /* ==========================================================================
+   FASE 4: ESTADOS, INTERACCIÓN Y ANIMACIONES
+   ========================================================================== */
+
+/* 1. Foco accesible visible solo al navegar con teclado (:focus-visible) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
 }
+
+/* 2. Transiciones suaves (200 ms) y estados activos/desactivados */
+.btn-brand,
+.nav-link,
+.model-card,
+.model-card__link {
+  transition: background-color 200ms ease,
+              color 200ms ease,
+              border-color 200ms ease,
+              transform 200ms ease,
+              box-shadow 200ms ease;
+}
+
+.btn-brand:active {
+  transform: scale(0.98);
+}
+
+.btn-brand:disabled,
+.btn-brand[aria-disabled="true"] {
+  opacity: 0.55;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Interacción sutil en las tarjetas de modelos */
+.model-card:hover,
+.model-card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 19, 24, 0.12);
+  border-color: var(--color-primary);
+}
+
+/* 3. Estado de error en el formulario (no depende solo del color) */
+.form-control:not(:placeholder-shown):invalid,
+.form-select:invalid:focus {
+  border-color: var(--color-error);
+  border-width: 2px;
+}
+
+.form-control:not(:placeholder-shown):invalid + .error-hint {
+  display: block;
+}
+
+/* 4. Entrada escalonada de las cards con @keyframes */
+@keyframes cardFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.model-card {
+  animation: cardFadeUp 300ms ease both;
+}
+
+.model-card:nth-child(2) {
+  animation-delay: 80ms;
+}
+
+.model-card:nth-child(3) {
+  animation-delay: 160ms;
+}
+
+/* 5. Menú móvil con transición suave */
+.navbar-collapse.collapsing {
+  transition: height 250ms ease;
+}
+
+/* 6. Preferencia de movimiento reducido (accesibilidad) */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}}
